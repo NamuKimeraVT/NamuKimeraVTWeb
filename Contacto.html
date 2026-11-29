@@ -1,62 +1,51 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <title>NamuKimeraVT - Contacto</title>
-    <meta charset="utf-8" />
-    <meta name="color-scheme" content="light only" />
-    <meta property="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" type="text/css" href="Estilos.css">
-    <link rel="stylesheet" type="text/css" href="EstilosAnimaciones.css">
-    <link rel="icon" type="image/png" href="img/Foto de Perfil.png" />
-    <link rel="apple-touch-icon" href="img/Foto de Perfil.png" />
-    <script src="BACKEND/app.py"></script>
-    <script src="BACKEND/formulario.js"></script>
-    <script src="Animations.js"></script>
-    <script src="Footer&Navloader.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="title.contacto">Contacto | NamuKimeraVT</title>
+    <meta name="color-scheme" content="light only">
+    <meta name="theme-color" content="#2b1766">
+    <meta property="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="Estilos.css">
+    <link rel="icon" type="image/png" href="img/Foto de Perfil.png">
+    <link rel="apple-touch-icon" href="img/Foto de Perfil.png">
+    <script src="SiteData.js"></script>
+    <script src="I18n.js"></script>
+    <script src="i18n/es.js" defer></script>
+    <script src="i18n/en.js" defer></script>
+    <script src="SiteLayout.js" defer></script>
+    <script src="BACKEND/formulario.js" defer></script>
+    <script src="Site.js" defer></script>
 </head>
-
-<body class="is-loading">
-    <div id="nav-container"></div>
-    <h1 id="texttitlemain1" class="text">♦ CONTACTO ♦</h1>
-    <section class="container">
-        <div class="section">
-            <p id="textp" class="text">
-                Usa este formulario para preguntarme lo que quieras, cosas como collabs, trabajo, etc.
-            </p>
-        </div>
-    </section>
-    <div>
-        <img src="img/LOGO ACTUAL.png" style="width: 60%; margin-left: 20%; margin-right: 20%;" class="animated-photo" data-animation="slide-left" />
-    </div>
-    <section id="main-form">
-        <section class="inner-form">
-            <!-- El id "form-contacto" coincide con el que usaremos en JS -->
-            <p id="texttitlemain4" class="text">Forma de Contacto</p>
-            <p id="textp" class="text">
-                Usa este formulario para preguntarme lo que quieras, cosas como collabs, trabajo, etc.
-            </p>
-            <form id="form-contacto">
-
-                <div class="form-group">
-                    <label for="input-nombre">Nombre</label>
-                    <input type="text" id="input-nombre" placeholder="Tu nombre completo" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="input-correo">Correo Electrónico</label>
-                    <input type="email" id="input-correo" placeholder="ejemplo@correo.com" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="input-mensaje">Mensaje</label>
-                    <textarea id="input-mensaje" placeholder="Escribe tu mensaje aquí..." required></textarea>
-                </div>
-
-                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
-            </form>
-        </section>
-    </section>
-    <div id="footer-container"></div>
+<body>
+    <a class="skip-link" href="#content" data-i18n="common.skip">Saltar al contenido</a>
+    <div id="site-header"></div>
+    <main id="content">
+<header class="page-head"><div class="wrap"><h1 data-i18n="contacto.d8a5">Contacto</h1><p class="lead" data-i18n="usa-este-formulario-para-pre.f991">Usa este formulario para preguntarme lo que quieras, cosas como collabs, trabajo, etc.</p></div></header>
+<div class="wrap">
+<form class="form-card" id="form-contacto">
+<div class="form-group">
+<label data-i18n="nombre.e684" for="input-nombre">Nombre</label>
+<input autocomplete="name" data-i18n-attr="placeholder:tu-nombre-completo.bc7e" id="input-nombre" name="nombre" placeholder="Tu nombre completo" required="" type="text"/>
+</div>
+<div class="form-group">
+<label data-i18n="correo-electronico.59a1" for="input-correo">Correo electrónico</label>
+<input autocomplete="email" data-i18n-attr="placeholder:ejemplo-correo-com.9c08" id="input-correo" name="correo" placeholder="ejemplo@correo.com" required="" type="email"/>
+</div>
+<div class="form-group">
+<label data-i18n="mensaje.eb9e" for="input-mensaje">Mensaje</label>
+<textarea data-i18n-attr="placeholder:escribe-tu-mensaje-aqui.6b9b" id="input-mensaje" name="mensaje" placeholder="Escribe tu mensaje aquí..." required=""></textarea>
+</div>
+<button class="btn btn--primary" data-i18n="enviar-mensaje.b25c" type="submit">Enviar mensaje</button>
+<p aria-live="polite" class="form-status" data-form-status="" hidden="" role="status"></p>
+</form>
+<p class="prose" data-i18n="prefieres-chatear-tambien-pu.4d41" data-i18n-html="">¿Prefieres chatear? También puedes escribirme en mi servidor de <a href="https://discord.gg/W3GWvjfpVm" rel="noopener noreferrer" target="_blank">Discord</a>.</p>
+</div>
+    </main>
+    <div id="site-footer"></div>
 </body>
 </html>

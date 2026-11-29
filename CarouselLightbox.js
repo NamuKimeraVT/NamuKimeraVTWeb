@@ -1,5 +1,13 @@
 class Lightbox {
-    constructor() {
+    static DEFAULT_LABELS = {
+        'lightbox.close': 'Cerrar',
+        'lightbox.prev': 'Anterior',
+        'lightbox.next': 'Siguiente',
+        'lightbox.counter': '{current} de {total}',
+    };
+
+    constructor(i18n = null) {
+        this.i18n = i18n;
         this.overlay = null;
         this.mediaContainer = null;
         this.caption = null;
@@ -15,6 +23,26 @@ class Lightbox {
 
         this._buildDom();
         this._bindEvents();
+        this._bindLanguageChange();
+    }
+
+    _label(key, params = {}) {
+        if (this.i18n) return this.i18n.t(key, params);
+        const template = Lightbox.DEFAULT_LABELS[key];
+        return template.replace(/\{(\w+)\}/g, (match, name) => params[name]);
+    }
+
+    _bindLanguageChange() {
+        if (!this.i18n) return;
+        this.i18n.onChange(() => this._updateCounter());
+    }
+
+    _updateCounter() {
+        if (!this.mediaItems.length) return;
+        this.counter.textContent = this._label('lightbox.counter', {
+            current: this.currentIndex + 1,
+            total: this.mediaItems.length,
+        });
     }
 
     _buildDom() {
@@ -23,14 +51,14 @@ class Lightbox {
         overlay.innerHTML = `
             <div class="lightbox-backdrop"></div>
             <div class="lightbox-content">
-                <button class="lightbox-close" aria-label="Cerrar">×</button>
+                <button class="lightbox-close" aria-label="${this._label('lightbox.close')}" data-i18n-attr="aria-label:lightbox.close">×</button>
                 <div class="lightbox-media"></div>
                 <div class="lightbox-footer">
                     <span class="lightbox-caption"></span>
                     <span class="lightbox-counter"></span>
                 </div>
-                <button class="lightbox-nav prev" aria-label="Anterior">&#10094;</button>
-                <button class="lightbox-nav next" aria-label="Siguiente">&#10095;</button>
+                <button class="lightbox-nav prev" aria-label="${this._label('lightbox.prev')}" data-i18n-attr="aria-label:lightbox.prev">&#10094;</button>
+                <button class="lightbox-nav next" aria-label="${this._label('lightbox.next')}" data-i18n-attr="aria-label:lightbox.next">&#10095;</button>
             </div>
         `;
         document.body.appendChild(overlay);
@@ -231,7 +259,7 @@ class Lightbox {
 
     _updateFooter(captionText) {
         this.caption.textContent = captionText;
-        this.counter.textContent = `${this.currentIndex + 1} de ${this.mediaItems.length}`;
+        this._updateCounter();
     }
 
     _showOverlay() {
@@ -488,7 +516,7 @@ function initCarousels(lightbox) {
 }
 
 window.addEventListener('DOMContentLoaded', () => {
-    const lightbox = new Lightbox();
+    const lightbox = new Lightbox(window.I18n || null);
     window.__lightboxController = lightbox; // se mantiene por compatibilidad si algo más lo usa
 
     initCarousels(lightbox);
