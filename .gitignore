@@ -1,0 +1,8 @@
+.env
+BACKEND/.env
+.env.*
+!.env.example
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
