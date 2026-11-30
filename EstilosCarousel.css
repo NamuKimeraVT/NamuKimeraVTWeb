@@ -29,9 +29,18 @@
     user-select: none;
 }
 
-.carousel-item { aspect-ratio: 16 / 9; }
-.carousel-item-vertical { aspect-ratio: 9 / 16; max-height: 34rem; }
-.carousel-item-cuadrado { aspect-ratio: 1 / 1; }
+.carousel-item {
+    aspect-ratio: 16 / 9;
+}
+
+.carousel-item-vertical {
+    aspect-ratio: 9 / 16;
+    max-height: 34rem;
+}
+
+.carousel-item-cuadrado {
+    aspect-ratio: 1 / 1;
+}
 
 .carousel-item a,
 .carousel-item-vertical a,
@@ -84,9 +93,18 @@
     user-select: none;
     transition: background 0.2s;
 }
-.carousel-button:hover { background: rgba(27, 19, 64, 0.88); }
-.carousel-button.prev { left: 0.5rem; }
-.carousel-button.next { right: 0.5rem; }
+
+.carousel-button:hover {
+    background: rgba(27, 19, 64, 0.88);
+}
+
+.carousel-button.prev {
+    left: 0.5rem;
+}
+
+.carousel-button.next {
+    right: 0.5rem;
+}
 
 /* =========================================================
    LIGHTBOX
@@ -100,7 +118,10 @@
     align-items: center;
     justify-content: center;
 }
-.lightbox-overlay.hidden { display: none; }
+
+.lightbox-overlay.hidden {
+    display: none;
+}
 
 .lightbox-backdrop {
     position: absolute;
@@ -173,9 +194,25 @@
     cursor: pointer;
     transition: background 0.2s;
 }
-.lightbox-close:hover,
-.lightbox-nav:hover { background: rgba(255, 255, 255, 0.22); }
 
-.lightbox-close { top: 0.75rem; right: 0.75rem; }
-.lightbox-nav.prev { left: 0.75rem; top: 50%; transform: translateY(-50%); }
-.lightbox-nav.next { right: 0.75rem; top: 50%; transform: translateY(-50%); }
+.lightbox-close:hover,
+.lightbox-nav:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+.lightbox-close {
+    top: 0.75rem;
+    right: 0.75rem;
+}
+
+.lightbox-nav.prev {
+    left: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.lightbox-nav.next {
+    right: 0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+}

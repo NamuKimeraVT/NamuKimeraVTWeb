@@ -7,10 +7,18 @@
 
 ## ⚠️ Urgente: seguridad del formulario
 El `BACKEND/app.py` original tenía la **contraseña de aplicación de Gmail escrita dentro del código**, y `Contacto.html` cargaba ese archivo con `<script src="BACKEND/app.py">`: en un hosting estático eso lo publica para cualquier visitante.
-- **Revoca esa contraseña de aplicación ahora** (cuenta de Google → Seguridad → Contraseñas de aplicaciones) y crea una nueva.
-- El nuevo `app.py` lee las credenciales de variables de entorno (ver `BACKEND/.env.example`). Nunca las escribas en el código ni subas un `.env`.
-- Revisa que ningún `.py` esté accesible por URL en tu hosting.
-- El formulario envía a `/enviar-formulario` (misma web). Si tu servidor Flask está en otra dirección, cambia `contact.endpoint` en `SiteData.js` y define `CONTACT_ALLOWED_ORIGIN`. Antes apuntaba a `127.0.0.1`, que nunca funcionaba para un visitante.
+- **Revoca esa contraseña de aplicación ahora** (cuenta de Google → Seguridad → Contraseñas de aplicaciones).
+- Nunca escribas claves en el código, el HTML ni en un ZIP.
+
+## Cómo hacer que el formulario funcione
+Una web de solo HTML no puede enviar correos: necesita "algo" que reciba el mensaje y lo reenvíe. Dos caminos:
+
+**Opción A (la más simple, sin servidor ni contraseñas): un servicio de formularios** como Formspree.
+1. Crea una cuenta y un formulario nuevo con tu correo; te dará una URL (algo como `https://formspree.io/f/xxxxxxxx`).
+2. Abre `SiteData.js`, busca `contact` y reemplaza el valor de `endpoint` por esa URL.
+3. Sube el sitio y prueba enviando un mensaje. Te llega a tu correo.
+
+**Opción B (tu propio backend):** usa `BACKEND/app.py` (Flask). Requiere un hosting que ejecute Python y las variables de entorno `CONTACT_EMAIL`, `CONTACT_APP_PASSWORD` (una contraseña de aplicación NUEVA) y `CONTACT_ALLOWED_ORIGIN` (ver `BACKEND/.env.example`). Luego pon la URL pública de ese servicio en `endpoint`.
 
 ## Cómo funciona el cambio de idioma
 - El texto en español está en el HTML. El inglés está en `i18n/en.js` (clave → texto). Cada elemento traducible tiene `data-i18n="clave"`.

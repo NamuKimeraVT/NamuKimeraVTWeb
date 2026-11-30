@@ -14,9 +14,11 @@ class ContactForm {
     }
 
     readValues() {
+        const correo = this.form.querySelector('#input-correo').value.trim();
         return {
             nombre: this.form.querySelector('#input-nombre').value.trim(),
-            correo: this.form.querySelector('#input-correo').value.trim(),
+            correo,
+            email: correo, // form services such as Formspree use this field as the reply-to address
             mensaje: this.form.querySelector('#input-mensaje').value.trim(),
         };
     }
@@ -37,7 +39,7 @@ class ContactForm {
     async post(values) {
         return fetch(this.endpoint, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
             body: JSON.stringify(values),
         });
     }
