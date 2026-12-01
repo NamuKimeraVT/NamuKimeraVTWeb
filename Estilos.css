@@ -790,3 +790,32 @@ main { display: block; padding-bottom: 4rem; }
 .offer__gallery > .portfolio-column:only-child { max-width: 34rem; }
 .empty-note { padding: 2rem; border: 1px dashed #c9c2e8; border-radius: var(--radius); color: var(--muted); text-align: center; }
 .offer__title { grid-column: 1 / -1; margin-bottom: -0.25rem; font-size: 1.35rem; }
+
+/* ---------- Client cards (video editing portfolio) ---------- */
+
+.clients { display: grid; gap: 1.5rem; margin-top: 1.25rem; }
+.client {
+    padding: clamp(1rem, 3vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--card);
+}
+.client__head { display: flex; align-items: center; gap: 1rem; }
+.client__avatar img {
+    width: 72px;
+    height: 72px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--lilac-soft);
+    object-fit: cover;
+}
+.client__info { display: grid; gap: 0.15rem; }
+.client__info h2 { font-size: 1.3rem; }
+.client__link { font-size: 0.95rem; font-weight: 600; }
+.client__gallery { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.client__gallery > h3 { margin-bottom: 0.9rem; font-size: 1.05rem; }
+.client .portfolio-column { background: var(--lilac-soft); border-color: transparent; }
+.client__gallery .portfolio-columns {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 30rem));
+    justify-content: start;
+}

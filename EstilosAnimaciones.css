@@ -113,6 +113,13 @@
 }
 
 @keyframes at-blink {
-    0%, 100% { border-color: transparent; }
-    50% { border-color: currentColor; }
+
+    0%,
+    100% {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: currentColor;
+    }
 }
