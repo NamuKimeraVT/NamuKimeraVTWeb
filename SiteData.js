@@ -7,7 +7,7 @@ window.SiteData = {
   },
   "contact": {
     "page": "Contacto.html",
-    "endpoint": "/enviar-formulario"
+    "endpoint": "https://formspree.io/f/mjywqjez"
   },
   "sections": {
     "commissions": {
