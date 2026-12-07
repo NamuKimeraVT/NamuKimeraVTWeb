@@ -1,7 +1,7 @@
 /*
- * Shared layout. Builds header, footer, service grids/tabs and link groups
- * from window.SiteData so every page uses one navigation definition.
- */
+    Shared layout. Builds header, footer, service grids/tabs and link groups
+    from window.SiteData so every page uses one navigation definition.
+*/
 (function (global) {
     'use strict';
 
