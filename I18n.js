@@ -1,11 +1,8 @@
-/*
- * Language engine.
- * - Spanish text lives in the HTML (source language).
- * - Other languages come from window.I18N_DICTIONARIES[lang][key].
- * - Elements opt in with data-i18n="key" (text) and
- *   data-i18n-attr="attribute:key;attribute:key" (attributes).
- * - data-i18n-html marks values that contain inline markup.
- */
+// Language engine.
+// - Spanish text lives in the HTML (source language).
+// - Other languages come from window.I18N_DICTIONARIES[lang][key].
+// - data-i18n="key" translates text; data-i18n-attr="attribute:key;attribute:key" translates attributes.
+// - data-i18n-html marks values that contain inline markup.
 (function (global) {
     'use strict';
 
@@ -174,6 +171,7 @@
             this.source = resolver.fallback;
             this.language = resolver.resolve();
             this.listeners = [];
+            this.beforeListeners = [];
         }
 
         t(key, params) {
@@ -193,10 +191,15 @@
 
         setLanguage(language) {
             if (!this.supported.includes(language) || language === this.language) return;
+            this.beforeListeners.forEach((listener) => listener(language));
             this.language = language;
             this.store.write(language);
             this.refresh(global.document);
             this.listeners.forEach((listener) => listener(language));
+        }
+
+        onBeforeChange(listener) {
+            this.beforeListeners.push(listener);
         }
 
         onChange(listener) {
