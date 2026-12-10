@@ -21,7 +21,11 @@
     <script src="i18n/en.js" defer></script>
     <script src="SiteLayout.js" defer></script>
     <script src="CarouselLightbox.js" defer></script>
+    <script src="libs/gsap/gsap.min.js" defer></script>
+    <script src="libs/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="libs/gsap/SplitText.min.js" defer></script>
     <script src="Site.js" defer></script>
+    <script src="Motion.js" defer></script>
 </head>
 
 <body>
@@ -31,7 +35,9 @@
     <main id="content">
         <header class="page-head">
             <div class="wrap">
-                <p class="crumbs"><a data-i18n="nav.portfolio" href="Portfolio.html">Portfolio</a></p>
+                <p class="crumbs">
+                    <a data-i18n="nav.portfolio" href="Portfolio.html">Portfolio</a>
+                </p>
                 <h1 data-i18n="service.covers">Portadas</h1>
             </div>
         </header>
@@ -48,18 +54,14 @@
                                         <button aria-label="Imagen anterior" class="carousel-button prev"
                                             data-i18n-attr="aria-label:carousel.prev" type="button">‹</button>
                                         <div class="carousel-track">
-
                                             <div class="carousel-item-vertical">
                                                 <img alt="" decoding="async" loading="lazy"
                                                     src="img/PORTFOLIO/PORTADAS/SIMPLES/PORTADA VERTICAL DISEÑOS CONCEPTUALES V1.png" />
                                             </div>
-
-
                                             <div class="carousel-item-vertical">
                                                 <img alt="" decoding="async" loading="lazy"
                                                     src="img/PORTFOLIO/PORTADAS/SIMPLES/PORTADA VERTICAL PIEZAS GRÁFICAS V1.png" />
                                             </div>
-
                                         </div>
                                         <button aria-label="Imagen siguiente" class="carousel-button next"
                                             data-i18n-attr="aria-label:carousel.next" type="button">›</button>
@@ -71,10 +73,6 @@
                                         <button aria-label="Imagen anterior" class="carousel-button prev"
                                             data-i18n-attr="aria-label:carousel.prev" type="button">‹</button>
                                         <div class="carousel-track">
-
-
-
-
                                             <div class="carousel-item-vertical">
                                                 <img alt="" decoding="async" loading="lazy"
                                                     src="img/PORTFOLIO/PORTADAS/COMPLEJAS/PORTADA VERTICAL PORTADAS V1.png" />
@@ -90,7 +88,6 @@
                                 </div>
                             </div>
                         </div>
-
                     </div>
                 </section>
             </div>

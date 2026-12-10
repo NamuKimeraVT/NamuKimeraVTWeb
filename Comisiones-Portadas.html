@@ -21,7 +21,11 @@
     <script src="i18n/en.js" defer></script>
     <script src="SiteLayout.js" defer></script>
     <script src="CarouselLightbox.js" defer></script>
+    <script src="libs/gsap/gsap.min.js" defer></script>
+    <script src="libs/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="libs/gsap/SplitText.min.js" defer></script>
     <script src="Site.js" defer></script>
+    <script src="Motion.js" defer></script>
 </head>
 
 <body>
@@ -31,7 +35,9 @@
     <main id="content">
         <header class="page-head">
             <div class="wrap">
-                <p class="crumbs"><a data-i18n="nav.commissions" href="Comisiones.html">Comisiones</a></p>
+                <p class="crumbs">
+                    <a data-i18n="nav.commissions" href="Comisiones.html">Comisiones</a>
+                </p>
                 <h1 data-i18n="service.covers">Portadas</h1>
             </div>
         </header>
@@ -39,7 +45,6 @@
             <div class="offers">
                 <section class="offer">
                     <div class="offer__gallery">
-
                         <div class="portfolio-column">
                             <h2 data-i18n="verticales.ac2d">Verticales</h2>
                             <div class="orientation-subgroups">
@@ -83,55 +88,47 @@
                                 </div>
                             </div>
                         </div>
-
-
                     </div>
                     <div class="offer__details">
                         <section class="price-group">
                             <h3 data-i18n="portadas-verticales.3b6a">Portadas verticales</h3>
                             <div class="lines"><span class="line" data-i18n="precios-10-8-simple-20-16-co.348d"
-                                    data-i18n-html="">
-                                    <strong>Precios:</strong> <strong class="price">$10, €8</strong> simple, <strong
-                                        class="price">$20, €16</strong> compleja. </span> <span class="line"
+                                    data-i18n-html=""> <strong>Precios:</strong> <strong class="price">$10, €8</strong>
+                                    simple, <strong class="price">$20, €16</strong> compleja. </span> <span class="line"
                                     data-i18n="paquetes-40-32-5-simples-80.d2d4" data-i18n-html="">
                                     <strong>Paquetes:</strong> <strong class="price">$40, €32</strong> 5 simples,
                                     <strong class="price">$80, €64</strong> 10 simples, <strong class="price">$80,
                                         €64</strong> 5 complejas, <strong class="price">$160, €128</strong> 10
-                                    complejas.
-                                </span> </div>
+                                    complejas. </span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="portadas-horizontales.8cd3">Portadas horizontales</h3>
                             <div class="lines"><span class="line" data-i18n="precios-20-16-simple-40-32-c.62a5"
-                                    data-i18n-html="">
-                                    <strong>Precios:</strong> <strong class="price">$20, €16</strong> simple, <strong
-                                        class="price">$40, €32</strong> compleja. </span> <span class="line"
+                                    data-i18n-html=""> <strong>Precios:</strong> <strong class="price">$20, €16</strong>
+                                    simple, <strong class="price">$40, €32</strong> compleja. </span> <span class="line"
                                     data-i18n="paquetes-80-64-5-simples-160.5471" data-i18n-html="">
                                     <strong>Paquetes:</strong> <strong class="price">$80, €64</strong> 5 simples,
                                     <strong class="price">$160, €128</strong> 10 simples, <strong class="price">$160,
                                         €128</strong> 5 complejas, <strong class="price">$320, €256</strong> 10
-                                    complejas.
-                                </span> </div>
+                                    complejas. </span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="cargos-extra.0299">Cargos extra</h3>
                             <div class="lines"><span class="line" data-i18n="5-10-usd-por-cada-archivo-ai.e157"
-                                    data-i18n-html="">
-                                    <strong class="price">+5-10 USD</strong> por cada <strong>Archivo
+                                    data-i18n-html=""> <strong class="price">+5-10 USD</strong> por cada <strong>Archivo
                                         AI/ASE/KRA/PSD</strong> que quiera.</span> <span class="line"
-                                    data-i18n="10-usd-por-c-u-con-detalles.9f6d" data-i18n-html="">
-                                    <strong class="price">+10 USD</strong> por C/U con <strong>Detalles
+                                    data-i18n="10-usd-por-c-u-con-detalles.9f6d" data-i18n-html=""> <strong
+                                        class="price">+10 USD</strong> por C/U con <strong>Detalles
                                         Adicionales</strong>.</span> <span class="line"
-                                    data-i18n="10-40-usd-por-c-u-estilo-pix.d3bb" data-i18n-html="">
-                                    <strong class="price">+10-40 USD</strong> por C/U <strong>Estilo Pixel
+                                    data-i18n="10-40-usd-por-c-u-estilo-pix.d3bb" data-i18n-html=""> <strong
+                                        class="price">+10-40 USD</strong> por C/U <strong>Estilo Pixel
                                         Art</strong>.</span> <span class="line"
-                                    data-i18n="15-60-usd-por-c-u-objetos-3d.ed26" data-i18n-html="">
-                                    <strong class="price">+15-60 USD</strong> por C/U <strong>Objetos
-                                        3D</strong>.</span> <span class="line"
-                                    data-i18n="40-por-c-u-cambio-de-color.96a6" data-i18n-html="">
+                                    data-i18n="15-60-usd-por-c-u-objetos-3d.ed26" data-i18n-html=""> <strong
+                                        class="price">+15-60 USD</strong> por C/U <strong>Objetos 3D</strong>.</span>
+                                <span class="line" data-i18n="40-por-c-u-cambio-de-color.96a6" data-i18n-html="">
                                     <strong class="price">+40%</strong> por C/U <strong>Cambio de Color</strong>.</span>
-                                <span class="line" data-i18n="50-por-c-u-modificaciones.67a5" data-i18n-html="">
-                                    <strong class="price">+50%</strong> por C/U <strong>Modificaciones</strong>.</span>
+                                <span class="line" data-i18n="50-por-c-u-modificaciones.67a5" data-i18n-html=""> <strong
+                                        class="price">+50%</strong> por C/U <strong>Modificaciones</strong>.</span>
                                 <span class="line" data-i18n="100-por-c-u-completamente-di.1294" data-i18n-html="">
                                     <strong class="price">+100%</strong> por C/U <strong>Completamente
                                         Diferente</strong>.</span> </div>
@@ -139,12 +136,11 @@
                         <section class="price-group">
                             <h3 data-i18n="anadidos.f61b">Añadidos</h3>
                             <div class="lines"><span class="line" data-i18n="diseno-conceptual-desde-15-1.4fe5"
-                                    data-i18n-html="">
-                                    <strong>Diseño conceptual:</strong> Desde <strong class="price">$15,
-                                        €12</strong>.</span> <span class="line" data-i18n="logo-desde-15-12.7652"
-                                    data-i18n-html="">
-                                    <strong>Logo:</strong> Desde <strong class="price">$15, €12</strong>.</span> <span
-                                    class="line" data-i18n="postproduccion-en-photoshop.f2b6" data-i18n-html="">
+                                    data-i18n-html=""> <strong>Diseño conceptual:</strong> Desde <strong
+                                        class="price">$15, €12</strong>.</span> <span class="line"
+                                    data-i18n="logo-desde-15-12.7652" data-i18n-html=""> <strong>Logo:</strong> Desde
+                                    <strong class="price">$15, €12</strong>.</span> <span class="line"
+                                    data-i18n="postproduccion-en-photoshop.f2b6" data-i18n-html="">
                                     <strong>Postproducción en Photoshop:</strong> Desde <strong class="price">$15,
                                         €12</strong>.</span> </div>
                         </section>
@@ -160,9 +156,8 @@
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="incluye.8834">Incluye</h3>
-                            <div class="lines" data-i18n="una-portada-en-tamano-1920x1.e3bc">
-                                Una Portada en tamaño 1920x1080px (Horizontal) o 1080x1920px (Vertical), en formato JPG.
-                            </div>
+                            <div class="lines" data-i18n="una-portada-en-tamano-1920x1.e3bc"> Una Portada en tamaño
+                                1920x1080px (Horizontal) o 1080x1920px (Vertical), en formato JPG. </div>
                         </section>
                         <section class="info-group">
                             <h3 data-i18n="inclusion-en-paquetes.2504">Inclusión en paquetes</h3>

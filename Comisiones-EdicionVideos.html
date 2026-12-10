@@ -21,7 +21,11 @@
     <script src="i18n/en.js" defer></script>
     <script src="SiteLayout.js" defer></script>
     <script src="CarouselLightbox.js" defer></script>
+    <script src="libs/gsap/gsap.min.js" defer></script>
+    <script src="libs/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="libs/gsap/SplitText.min.js" defer></script>
     <script src="Site.js" defer></script>
+    <script src="Motion.js" defer></script>
 </head>
 
 <body>
@@ -31,7 +35,9 @@
     <main id="content">
         <header class="page-head">
             <div class="wrap">
-                <p class="crumbs"><a data-i18n="nav.commissions" href="Comisiones.html">Comisiones</a></p>
+                <p class="crumbs">
+                    <a data-i18n="nav.commissions" href="Comisiones.html">Comisiones</a>
+                </p>
                 <h1 data-i18n="service.video">Edición de videos</h1>
             </div>
         </header>
@@ -46,36 +52,35 @@
                                 <div class="carousel-track">
                                     <div class="carousel-item-cuadrado">
                                         <a href="https://www.instagram.com/red.huelladigital/" rel="noopener noreferrer"
-                                            target="_blank">
-                                            <img alt="" decoding="async" loading="lazy"
+                                            target="_blank"> <img alt="" decoding="async" loading="lazy"
                                                 src="img/PORTFOLIO/PIEZAS GRÁFICAS/FOTOS/COMPLEJAS/FOTO DE PERFIL HUELLA DIGITAL V1.jpg" />
                                         </a>
                                     </div>
                                     <div class="carousel-item-cuadrado">
                                         <a href="https://www.youtube.com/channel/UC1dlYz5mq8Rai8eLq1aN7Gg"
-                                            rel="noopener noreferrer" target="_blank">
-                                            <img alt="" decoding="async" loading="lazy"
+                                            rel="noopener noreferrer" target="_blank"> <img alt="" decoding="async"
+                                                loading="lazy"
                                                 src="img/PORTFOLIO/PIEZAS GRÁFICAS/FOTOS/SIMPLES/FOTO DE PERFIL NAMUKIMERAVT (YOUTUBESTREAMS) V1.jpg" />
                                         </a>
                                     </div>
                                     <div class="carousel-item-cuadrado">
                                         <a href="https://www.youtube.com/playlist?list=PLcmLjc66XEZYYiFfIqlJErp7sbVG_KwGZ"
-                                            rel="noopener noreferrer" target="_blank">
-                                            <img alt="" decoding="async" loading="lazy"
+                                            rel="noopener noreferrer" target="_blank"> <img alt="" decoding="async"
+                                                loading="lazy"
                                                 src="img/PORTFOLIO/PIEZAS GRÁFICAS/FOTOS/SIMPLES/FOTO DE PERFIL NAMUVT STUDIOS V1.jpg" />
                                         </a>
                                     </div>
                                     <div class="carousel-item-cuadrado">
                                         <a href="https://www.youtube.com/playlist?list=PLWjuaAfPrDK2g0jclQIS4La9h0oHlqcdo"
-                                            rel="noopener noreferrer" target="_blank">
-                                            <img alt="" decoding="async" loading="lazy"
+                                            rel="noopener noreferrer" target="_blank"> <img alt="" decoding="async"
+                                                loading="lazy"
                                                 src="img/PORTFOLIO/PIEZAS GRÁFICAS/FOTOS/SIMPLES/FOTO DE PERFIL SUPER NAMU WORLD V1.jpg" />
                                         </a>
                                     </div>
                                     <div class="carousel-item-cuadrado">
                                         <a href="https://www.youtube.com/playlist?list=PL_9DAA_zYzdn3kYEfbFJK9dS0P_GRKnII"
-                                            rel="noopener noreferrer" target="_blank">
-                                            <img alt="" decoding="async" loading="lazy"
+                                            rel="noopener noreferrer" target="_blank"> <img alt="" decoding="async"
+                                                loading="lazy"
                                                 src="img/PORTFOLIO/EDICIÓN DE VIDEOS/VIDEOS/UroneJR Foto de Perfil.png" />
                                         </a>
                                     </div>
@@ -89,76 +94,68 @@
                         <section class="price-group">
                             <h3 data-i18n="videos.56b7">Videos</h3>
                             <div class="lines"><span class="line" data-i18n="1-vertical-desde-25-20.f5ae"
-                                    data-i18n-html="">
-                                    <strong>1 vertical:</strong> Desde <strong class="price">$25, €20</strong>.</span>
-                                <span class="line" data-i18n="1-horizontal-desde-40-32.6a0e" data-i18n-html="">
-                                    <strong>1 horizontal:</strong> Desde <strong class="price">$40, €32</strong>.</span>
-                                <span class="line" data-i18n="5-verticales-desde-100-80.6fd0" data-i18n-html="">
-                                    <strong>5 verticales:</strong> Desde <strong class="price">$100,
-                                        €80</strong>.</span> <span class="line"
-                                    data-i18n="5-horizontales-desde-160-128.3a27" data-i18n-html="">
+                                    data-i18n-html=""> <strong>1 vertical:</strong> Desde <strong class="price">$25,
+                                        €20</strong>.</span> <span class="line"
+                                    data-i18n="1-horizontal-desde-40-32.6a0e" data-i18n-html=""> <strong>1
+                                        horizontal:</strong> Desde <strong class="price">$40, €32</strong>.</span> <span
+                                    class="line" data-i18n="5-verticales-desde-100-80.6fd0" data-i18n-html=""> <strong>5
+                                        verticales:</strong> Desde <strong class="price">$100, €80</strong>.</span>
+                                <span class="line" data-i18n="5-horizontales-desde-160-128.3a27" data-i18n-html="">
                                     <strong>5 horizontales:</strong> Desde <strong class="price">$160,
                                         €128</strong>.</span> <span class="line"
-                                    data-i18n="10-verticales-desde-200-160.0377" data-i18n-html="">
-                                    <strong>10 verticales:</strong> Desde <strong class="price">$200,
-                                        €160</strong>.</span> <span class="line"
-                                    data-i18n="10-horizontales-desde-320-25.27ce" data-i18n-html="">
+                                    data-i18n="10-verticales-desde-200-160.0377" data-i18n-html=""> <strong>10
+                                        verticales:</strong> Desde <strong class="price">$200, €160</strong>.</span>
+                                <span class="line" data-i18n="10-horizontales-desde-320-25.27ce" data-i18n-html="">
                                     <strong>10 horizontales:</strong> Desde <strong class="price">$320, €256</strong>.
                                 </span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="paquetes.fe6b">Paquetes</h3>
                             <div class="lines"><span class="line" data-i18n="1-horizontal-1-vertical-desd.4ced"
-                                    data-i18n-html="">
-                                    <strong>1 horizontal + 1 vertical:</strong> Desde <strong class="price">$60,
-                                        €48</strong>.</span> <span class="line"
-                                    data-i18n="5-horizontales-5-verticales.9458" data-i18n-html="">
-                                    <strong>5 horizontales + 5 verticales:</strong> Desde <strong class="price">$240,
+                                    data-i18n-html=""> <strong>1 horizontal + 1 vertical:</strong> Desde <strong
+                                        class="price">$60, €48</strong>.</span> <span class="line"
+                                    data-i18n="5-horizontales-5-verticales.9458" data-i18n-html=""> <strong>5
+                                        horizontales + 5 verticales:</strong> Desde <strong class="price">$240,
                                         €192</strong>.</span> <span class="line"
-                                    data-i18n="10-horizontales-10-verticale.885d" data-i18n-html="">
-                                    <strong>10 horizontales + 10 verticales:</strong> Desde <strong class="price">$480,
-                                        €384</strong>.
-                                </span> </div>
+                                    data-i18n="10-horizontales-10-verticale.885d" data-i18n-html=""> <strong>10
+                                        horizontales + 10 verticales:</strong> Desde <strong class="price">$480,
+                                        €384</strong>. </span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="cargos-extra.0299">Cargos extra</h3>
                             <div class="lines"><span class="line" data-i18n="5-10-usd-por-cada-archivo-ae.f8ba"
-                                    data-i18n-html="">
-                                    <strong class="price">+5-10 USD</strong> por cada <strong>Archivo
+                                    data-i18n-html=""> <strong class="price">+5-10 USD</strong> por cada <strong>Archivo
                                         AEP/PRPROJ/SESX</strong> que quiera.</span> <span class="line"
-                                    data-i18n="10-usd-por-c-u-con-detalles.9f6d" data-i18n-html="">
-                                    <strong class="price">+10 USD</strong> por C/U con <strong>Detalles
+                                    data-i18n="10-usd-por-c-u-con-detalles.9f6d" data-i18n-html=""> <strong
+                                        class="price">+10 USD</strong> por C/U con <strong>Detalles
                                         Adicionales</strong>.</span> <span class="line"
-                                    data-i18n="50-por-c-u-con-modificacione.eb46" data-i18n-html="">
-                                    <strong class="price">+50%</strong> por C/U con
-                                    <strong>Modificaciones</strong>.</span> <span class="line"
-                                    data-i18n="60-por-c-u-con-animaciones-e.cda1" data-i18n-html="">
+                                    data-i18n="50-por-c-u-con-modificacione.eb46" data-i18n-html=""> <strong
+                                        class="price">+50%</strong> por C/U con <strong>Modificaciones</strong>.</span>
+                                <span class="line" data-i18n="60-por-c-u-con-animaciones-e.cda1" data-i18n-html="">
                                     <strong class="price">+60%</strong> por C/U con <strong>Animaciones en After Effects
                                         (Máximo 6)</strong>.</span> <span class="line"
-                                    data-i18n="60-por-c-u-con-correccion-de.c8de" data-i18n-html="">
-                                    <strong class="price">+60%</strong> por C/U con <strong>Corrección de
+                                    data-i18n="60-por-c-u-con-correccion-de.c8de" data-i18n-html=""> <strong
+                                        class="price">+60%</strong> por C/U con <strong>Corrección de
                                         Color</strong>.</span> <span class="line"
-                                    data-i18n="100-por-c-u-completamente-di.1294" data-i18n-html="">
-                                    <strong class="price">+100%</strong> por C/U <strong>Completamente
+                                    data-i18n="100-por-c-u-completamente-di.1294" data-i18n-html=""> <strong
+                                        class="price">+100%</strong> por C/U <strong>Completamente
                                         Diferente</strong>.</span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="anadidos.f61b">Añadidos</h3>
                             <div class="lines"><span class="line" data-i18n="diseno-conceptual-desde-10-8.7249"
-                                    data-i18n-html="">
-                                    <strong>Diseño conceptual:</strong> Desde <strong class="price">$10,
-                                        €8</strong>.</span> <span class="line"
+                                    data-i18n-html=""> <strong>Diseño conceptual:</strong> Desde <strong
+                                        class="price">$10, €8</strong>.</span> <span class="line"
                                     data-i18n="ilustraciones-2d-desde-15-12.8454" data-i18n-html="">
                                     <strong>Ilustraciones 2D:</strong> Desde <strong class="price">$15,
                                         €12</strong>.</span> <span class="line" data-i18n="logo-desde-15-12.7652"
-                                    data-i18n-html="">
-                                    <strong>Logo:</strong> Desde <strong class="price">$15, €12</strong>.</span> <span
-                                    class="line" data-i18n="postproduccion-en-after-effe.3aac" data-i18n-html="">
+                                    data-i18n-html=""> <strong>Logo:</strong> Desde <strong class="price">$15,
+                                        €12</strong>.</span> <span class="line"
+                                    data-i18n="postproduccion-en-after-effe.3aac" data-i18n-html="">
                                     <strong>Postproducción en After Effects:</strong> Desde <strong class="price">$20,
                                         €16</strong>.</span> <span class="line" data-i18n="modelos-3d-desde-30-24.10c4"
-                                    data-i18n-html="">
-                                    <strong>Modelos 3D:</strong> Desde <strong class="price">$30, €24</strong>.</span>
-                            </div>
+                                    data-i18n-html=""> <strong>Modelos 3D:</strong> Desde <strong class="price">$30,
+                                        €24</strong>.</span> </div>
                         </section>
                         <section class="info-group">
                             <h3 data-i18n="incluye.8834">Incluye</h3>
@@ -181,7 +178,6 @@
                 </section>
                 <section class="offer">
                     <div class="offer__gallery">
-
                         <div class="portfolio-column">
                             <h4 data-i18n="verticales.ac2d">Verticales</h4>
                             <div class="orientation-subgroups">
@@ -212,7 +208,6 @@
                                             data-i18n-attr="aria-label:carousel.next" type="button">›</button>
                                     </div>
                                 </div>
-
                             </div>
                         </div>
                         <div class="portfolio-column">
@@ -266,84 +261,76 @@
                                 </div>
                             </div>
                         </div>
-
                     </div>
                     <div class="offer__details">
                         <section class="price-group">
                             <h3 data-i18n="miniaturas.fb62">Miniaturas</h3>
                             <div class="lines"><span class="line" data-i18n="1-vertical-desde-10-8.107f"
-                                    data-i18n-html="">
-                                    <strong>1 vertical:</strong> Desde <strong class="price">$10, €8</strong>.</span>
-                                <span class="line" data-i18n="1-horizontal-desde-15-12.e14b" data-i18n-html="">
-                                    <strong>1 horizontal:</strong> Desde <strong class="price">$15, €12</strong>.</span>
-                                <span class="line" data-i18n="5-verticales-desde-40-32.c6c0" data-i18n-html="">
-                                    <strong>5 verticales:</strong> Desde <strong class="price">$40, €32</strong>.</span>
-                                <span class="line" data-i18n="5-horizontales-desde-60-48.344e" data-i18n-html="">
+                                    data-i18n-html=""> <strong>1 vertical:</strong> Desde <strong class="price">$10,
+                                        €8</strong>.</span> <span class="line" data-i18n="1-horizontal-desde-15-12.e14b"
+                                    data-i18n-html=""> <strong>1 horizontal:</strong> Desde <strong class="price">$15,
+                                        €12</strong>.</span> <span class="line"
+                                    data-i18n="5-verticales-desde-40-32.c6c0" data-i18n-html=""> <strong>5
+                                        verticales:</strong> Desde <strong class="price">$40, €32</strong>.</span> <span
+                                    class="line" data-i18n="5-horizontales-desde-60-48.344e" data-i18n-html="">
                                     <strong>5 horizontales:</strong> Desde <strong class="price">$60,
                                         €48</strong>.</span> <span class="line"
-                                    data-i18n="10-verticales-desde-80-64.1e22" data-i18n-html="">
-                                    <strong>10 verticales:</strong> Desde <strong class="price">$80,
-                                        €64</strong>.</span> <span class="line"
-                                    data-i18n="10-horizontales-desde-120-96.efbb" data-i18n-html="">
+                                    data-i18n="10-verticales-desde-80-64.1e22" data-i18n-html=""> <strong>10
+                                        verticales:</strong> Desde <strong class="price">$80, €64</strong>.</span> <span
+                                    class="line" data-i18n="10-horizontales-desde-120-96.efbb" data-i18n-html="">
                                     <strong>10 horizontales:</strong> Desde <strong class="price">$120, €96</strong>.
                                 </span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="paquetes.fe6b">Paquetes</h3>
                             <div class="lines"><span class="line" data-i18n="1-horizontal-1-vertical-desd.eb58"
-                                    data-i18n-html="">
-                                    <strong>1 horizontal + 1 vertical:</strong> Desde <strong class="price">$20,
-                                        €16</strong>.</span> <span class="line"
-                                    data-i18n="5-horizontales-5-verticales.ee32" data-i18n-html="">
-                                    <strong>5 horizontales + 5 verticales:</strong> Desde <strong class="price">$80,
+                                    data-i18n-html=""> <strong>1 horizontal + 1 vertical:</strong> Desde <strong
+                                        class="price">$20, €16</strong>.</span> <span class="line"
+                                    data-i18n="5-horizontales-5-verticales.ee32" data-i18n-html=""> <strong>5
+                                        horizontales + 5 verticales:</strong> Desde <strong class="price">$80,
                                         €64</strong>.</span> <span class="line"
-                                    data-i18n="10-horizontales-10-verticale.c541" data-i18n-html="">
-                                    <strong>10 horizontales + 10 verticales:</strong> Desde <strong class="price">$160,
-                                        €128</strong>.
-                                </span> </div>
+                                    data-i18n="10-horizontales-10-verticale.c541" data-i18n-html=""> <strong>10
+                                        horizontales + 10 verticales:</strong> Desde <strong class="price">$160,
+                                        €128</strong>. </span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="cargos-extra.0299">Cargos extra</h3>
                             <div class="lines"><span class="line" data-i18n="5-10-usd-por-cada-archivo-as.e337"
-                                    data-i18n-html="">
-                                    <strong class="price">+5-10 USD</strong> por cada <strong>Archivo ASE/PSD</strong>
-                                    que quiera.</span> <span class="line" data-i18n="10-usd-por-c-u-con-detalles.9f6d"
-                                    data-i18n-html="">
-                                    <strong class="price">+10 USD</strong> por C/U con <strong>Detalles
+                                    data-i18n-html=""> <strong class="price">+5-10 USD</strong> por cada <strong>Archivo
+                                        ASE/PSD</strong> que quiera.</span> <span class="line"
+                                    data-i18n="10-usd-por-c-u-con-detalles.9f6d" data-i18n-html=""> <strong
+                                        class="price">+10 USD</strong> por C/U con <strong>Detalles
                                         Adicionales</strong>.</span> <span class="line"
-                                    data-i18n="25-por-c-u-con-arreglo-de-ca.3314" data-i18n-html="">
-                                    <strong class="price">+25%</strong> por C/U con <strong>Arreglo de Calidad a Imagen
+                                    data-i18n="25-por-c-u-con-arreglo-de-ca.3314" data-i18n-html=""> <strong
+                                        class="price">+25%</strong> por C/U con <strong>Arreglo de Calidad a Imagen
                                         (Hasta 3)</strong>.</span> <span class="line"
-                                    data-i18n="40-por-c-u-con-cambio-de-col.6651" data-i18n-html="">
-                                    <strong class="price">+40%</strong> por C/U con <strong>Cambio de
-                                        Color</strong>.</span> <span class="line"
-                                    data-i18n="50-por-c-u-con-modificacione.eb46" data-i18n-html="">
+                                    data-i18n="40-por-c-u-con-cambio-de-col.6651" data-i18n-html=""> <strong
+                                        class="price">+40%</strong> por C/U con <strong>Cambio de Color</strong>.</span>
+                                <span class="line" data-i18n="50-por-c-u-con-modificacione.eb46" data-i18n-html="">
                                     <strong class="price">+50%</strong> por C/U con
                                     <strong>Modificaciones</strong>.</span> <span class="line"
-                                    data-i18n="60-por-c-u-con-correccion-de.c8de" data-i18n-html="">
-                                    <strong class="price">+60%</strong> por C/U con <strong>Corrección de
+                                    data-i18n="60-por-c-u-con-correccion-de.c8de" data-i18n-html=""> <strong
+                                        class="price">+60%</strong> por C/U con <strong>Corrección de
                                         Color</strong>.</span> <span class="line"
-                                    data-i18n="100-por-c-u-completamente-di.1294" data-i18n-html="">
-                                    <strong class="price">+100%</strong> por C/U <strong>Completamente
+                                    data-i18n="100-por-c-u-completamente-di.1294" data-i18n-html=""> <strong
+                                        class="price">+100%</strong> por C/U <strong>Completamente
                                         Diferente</strong>.</span> </div>
                         </section>
                         <section class="price-group">
                             <h3 data-i18n="anadidos.f61b">Añadidos</h3>
                             <div class="lines"><span class="line" data-i18n="variante-extra-desde-10-8.a440"
-                                    data-i18n-html="">
-                                    <strong>Variante extra:</strong> Desde <strong class="price">$10,
+                                    data-i18n-html=""> <strong>Variante extra:</strong> Desde <strong class="price">$10,
                                         €8</strong>.</span> <span class="line"
                                     data-i18n="ilustraciones-2d-desde-15-12.8454" data-i18n-html="">
                                     <strong>Ilustraciones 2D:</strong> Desde <strong class="price">$15,
                                         €12</strong>.</span> <span class="line" data-i18n="logo-desde-15-12.7652"
-                                    data-i18n-html="">
-                                    <strong>Logo:</strong> Desde <strong class="price">$15, €12</strong>.</span> <span
-                                    class="line" data-i18n="ilustraciones-pixel-art-desd.9dc7" data-i18n-html="">
+                                    data-i18n-html=""> <strong>Logo:</strong> Desde <strong class="price">$15,
+                                        €12</strong>.</span> <span class="line"
+                                    data-i18n="ilustraciones-pixel-art-desd.9dc7" data-i18n-html="">
                                     <strong>Ilustraciones pixel art:</strong> Desde <strong class="price">$20,
                                         €16</strong>.</span> <span class="line" data-i18n="modelos-3d-desde-30-24.10c4"
-                                    data-i18n-html="">
-                                    <strong>Modelos 3D:</strong> Desde <strong class="price">$30, €24</strong>.</span>
-                            </div>
+                                    data-i18n-html=""> <strong>Modelos 3D:</strong> Desde <strong class="price">$30,
+                                        €24</strong>.</span> </div>
                         </section>
                         <section class="info-group">
                             <h3 data-i18n="incluye.8834">Incluye</h3>

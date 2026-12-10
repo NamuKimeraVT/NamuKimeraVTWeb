@@ -19,7 +19,11 @@
     <script src="i18n/es.js" defer></script>
     <script src="i18n/en.js" defer></script>
     <script src="SiteLayout.js" defer></script>
+    <script src="libs/gsap/gsap.min.js" defer></script>
+    <script src="libs/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="libs/gsap/SplitText.min.js" defer></script>
     <script src="Site.js" defer></script>
+    <script src="Motion.js" defer></script>
 </head>
 
 <body>
@@ -29,20 +33,14 @@
         <header class="page-head">
             <div class="wrap">
                 <h1 data-i18n="preguntas-frecuentes.a4d1">Preguntas frecuentes</h1>
-                <p class="lead" data-i18n="en-esta-seccion-voy-a-respon.2baf">
-                    En esta sección voy a responder las preguntas que me hacen más seguido, y también algunas que no me
-                    hacen tan seguido pero que igual quiero responder. Si tenés alguna pregunta que no respondí, o
-                    querés
-                    que responda alguna pregunta que no respondí, podés mandarme un mensaje a mi correo electrónico, o a
-                    mis
-                    redes sociales, y si es una pregunta que me hacen seguido, o una pregunta que me parece interesante,
-                    la
-                    voy a responder y la voy a agregar a esta sección. Antes de nada, quiero aclarar que no soy un
-                    experto
-                    en nada, y que las respuestas que voy a dar son simplemente mi opinión, y no tienen que ser tomadas
-                    como
-                    una verdad absoluta. Dicho esto, vamos a las preguntas:
-                </p>
+                <p class="lead" data-i18n="en-esta-seccion-voy-a-respon.2baf"> En esta sección voy a responder las
+                    preguntas que me hacen más seguido, y también algunas que no me hacen tan seguido pero que igual
+                    quiero responder. Si tenés alguna pregunta que no respondí, o querés que responda alguna pregunta
+                    que no respondí, podés mandarme un mensaje a mi correo electrónico, o a mis redes sociales, y si es
+                    una pregunta que me hacen seguido, o una pregunta que me parece interesante, la voy a responder y la
+                    voy a agregar a esta sección. Antes de nada, quiero aclarar que no soy un experto en nada, y que las
+                    respuestas que voy a dar son simplemente mi opinión, y no tienen que ser tomadas como una verdad
+                    absoluta. Dicho esto, vamos a las preguntas: </p>
             </div>
         </header>
         <div class="wrap">
@@ -174,7 +172,6 @@
                             <li data-i18n="figma-para-disenar-el-flujo.063d" data-i18n-html=""><strong>Figma</strong>
                                 para diseñar el flujo de los menús, pantallas de carga, inventarios y pantallas de juego
                                 (HUD), permitiendo crear prototipos interactivos antes de programarlos.</li>
-
                             <li data-i18n="flameshot-para-hacer-captura.c08b" data-i18n-html="">
                                 <strong>Flameshot</strong> para hacer capturas de pantalla en el PC.</li>
                             <li data-i18n="gb-studio-para-crear-videoju.bdfc" data-i18n-html=""><strong>GB
@@ -197,7 +194,6 @@
                                 para hacer Obras Literarias e Ilustraciones 2D, tanto para <strong>proyectos
                                     personales</strong> de <strong>YouTube</strong> (Ilustraciones para Miniaturas,
                                 Cosplays de mi Avatar, Curis, Novelas, Mangas, Manhwas, etc.).</li>
-
                             <li data-i18n="media-encoder-para-exportar.be71" data-i18n-html=""><strong>Media
                                     Encoder</strong> para exportar mis <strong>proyectos</strong> de Premiere Pro de
                                 <strong>YouTube</strong> (Videos, etc.).</li>
@@ -211,9 +207,6 @@
                             <li data-i18n="roblox-studio-para-crear-vid.6bbb" data-i18n-html=""><strong>Roblox
                                     Studio</strong> para crear Videojuegos en Roblox (Plataformas, Aventuras, etc.).
                             </li>
-
-
-
                             <li data-i18n="trello-para-gestionar-todos.a963" data-i18n-html=""><strong>Trello</strong>
                                 para gestionar todos mis <strong>proyectos personales</strong> de Videojuegos y
                                 Softwares si uso Metodología <strong>Kanban</strong>.</li>
@@ -254,7 +247,6 @@
                                 para <strong>proyectos web</strong>, es para físicas 2D.</li>
                             <li data-i18n="cannon-js-para-proyectos-web.5a0d" data-i18n-html="">
                                 <strong>Cannon.js</strong> para <strong>proyectos web</strong>, es para físicas 3D.</li>
-
                             <li data-i18n="pixijs-para-proyectos-web-es.9264" data-i18n-html=""><strong>PixiJS</strong>
                                 para <strong>proyectos web</strong>, es para renderizar gráficos 2D.</li>
                             <li data-i18n="estoy-aprendiendo-a-usar-gsa.f236" data-i18n-html="">Estoy aprendiendo a usar
