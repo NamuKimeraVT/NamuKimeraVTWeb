@@ -1346,13 +1346,6 @@ main {
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
     }
-
-    .ap-base,
-    .at-base,
-    .at-segment {
-        opacity: 1 !important;
-        transform: none !important;
-    }
 }
 
 /* ---------- Small helpers ---------- */
